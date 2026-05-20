@@ -1,0 +1,175 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    overflow-x:hidden;
+}
+
+/* QUIZ */
+
+.quiz{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:30px;
+    background:linear-gradient(135deg,#ffb347,#ff7b00);
+    color:white;
+}
+
+.quiz img{
+    width:220px;
+    border-radius:25px;
+    margin-bottom:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+.quiz h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.quiz p{
+    font-size:20px;
+    margin-bottom:40px;
+}
+
+.opciones{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    width:100%;
+    max-width:400px;
+}
+
+.opciones button{
+    padding:18px;
+    border:none;
+    border-radius:18px;
+    font-size:18px;
+    cursor:pointer;
+    background:white;
+    color:#ff7b00;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.opciones button:hover{
+    transform:scale(1.05);
+    background:#fff2e6;
+}
+
+/* PUNTAJE */
+
+.puntaje{
+    margin-top:25px;
+    font-size:22px;
+}
+
+/* DONACION */
+
+.donacion{
+    display:none;
+    min-height:100vh;
+    padding:100px 8%;
+    text-align:center;
+    background:white;
+}
+
+.donacion h1{
+    font-size:55px;
+    color:#ff7b00;
+}
+
+.donacion p{
+    margin:20px 0 40px;
+    color:#555;
+    font-size:20px;
+}
+
+.qr-box{
+    width:340px;
+    margin:auto;
+    background:#f9f9f9;
+    padding:30px;
+    border-radius:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    animation:brillo 1.5s infinite alternate;
+}
+
+.qr-box img{
+    width:80%;
+    border-radius:20px;
+}
+
+.qr-box h2{
+    margin-top:20px;
+    color:#ff7b00;
+}
+
+@keyframes brillo{
+
+    from{
+        transform:scale(1);
+        box-shadow:0 0 15px rgba(255,123,0,0.2);
+    }
+
+    to{
+        transform:scale(1.04);
+        box-shadow:0 0 35px rgba(255,123,0,0.6);
+    }
+
+}
+
+/* META */
+
+.meta{
+    margin-top:60px;
+}
+
+.barra{
+    width:100%;
+    max-width:700px;
+    height:35px;
+    background:#ddd;
+    margin:auto;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.progreso{
+    width:0%;
+    height:100%;
+    background:linear-gradient(90deg,#ff7b00,#ffb347);
+    transition:3s;
+}
+
+#texto{
+    margin-top:20px;
+    font-size:22px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .quiz h1{
+        font-size:32px;
+    }
+
+    .donacion h1{
+        font-size:40px;
+    }
+
+    .qr-box{
+        width:100%;
+    }
+
+}
